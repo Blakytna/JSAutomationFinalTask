@@ -22,5 +22,5 @@ export default defineConfig([
       $: 'readonly', 
       $$: 'readonly', 
       expect: 'readonly'} } },
-           eslintConfigPrettier
+      eslintConfigPrettier
 ]);
