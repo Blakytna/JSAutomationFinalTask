@@ -15,7 +15,7 @@ This is a final automation project focusing on end-to-end testing for the [Sauce
 
 1. Clone the repository:
 ```
-git clone <repository-link>
+git clone Blakytna/JSAutomationFinalTask
 cd JSAutomationFinalTask
 ```
 
