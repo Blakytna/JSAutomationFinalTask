@@ -3,11 +3,11 @@ class ProductsPage {
     return $('.title');
   }
 
-  get shopingCartLink() {
+  get shoppingCartLink() {
     return $('.shopping_cart_link');
   }
 
-  get shopingCartBage() {
+  get shoppingCartBadge() {
     return $('.shopping_cart_badge');
   }
 
@@ -31,11 +31,11 @@ class ProductsPage {
   }
 
   async checkItemsQtyInCartIcon(expectedQtyStr) {
-    await expect(this.shopingCartBage).toHaveText(expectedQtyStr);
+    await expect(this.shoppingCartBadge).toHaveText(expectedQtyStr);
   }
 
   async goToCart() {
-    await this.shopingCartLink.click();
+    await this.shoppingCartLink.click();
   }
 }
 

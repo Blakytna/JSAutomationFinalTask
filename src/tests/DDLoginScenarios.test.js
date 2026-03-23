@@ -2,10 +2,11 @@ const ProductsPage = require('../po/pages/products.page');
 const LoginPage = require('../po/pages/login.page');
 
 const { getTestData } = require('./testData');
-const loginPage = new LoginPage();
-const productsPage = new ProductsPage();
 
 describe('Login tests', () => {
+  const loginPage = new LoginPage();
+  const productsPage = new ProductsPage();
+
   beforeEach(async () => {
     await loginPage.open();
   });

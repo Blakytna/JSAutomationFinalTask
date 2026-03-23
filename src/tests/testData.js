@@ -1,5 +1,5 @@
 function getTestData(name) {
-  const tetsData = {
+  const testData = {
     E2EScenariosUsername: 'standard_user',
     E2EScenariosPassword: 'secret_sauce',
     E2EScenariosItemNameToAdd: 'Sauce Labs Bike Light',
@@ -17,7 +17,7 @@ function getTestData(name) {
     ],
   };
 
-  return tetsData[name];
+  return testData[name];
 }
 
 module.exports = {

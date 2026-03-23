@@ -5,16 +5,16 @@ const CheckoutOverviewPage = require('../po/pages/checkoutOverview.page');
 const ProductsPage = require('../po/pages/products.page');
 const LoginPage = require('../po/pages/login.page');
 
-const loginPage = new LoginPage();
-const productsPage = new ProductsPage();
-const cartPage = new CartPage();
-const checkoutPage = new CheckoutPage();
-const checkoutOverviewPage = new CheckoutOverviewPage();
-const checkoutCompletePage = new CheckoutCompletePage();
-
 const { getTestData } = require('./testData');
 
 describe('E2E Scenarios', () => {
+  const loginPage = new LoginPage();
+  const productsPage = new ProductsPage();
+  const cartPage = new CartPage();
+  const checkoutPage = new CheckoutPage();
+  const checkoutOverviewPage = new CheckoutOverviewPage();
+  const checkoutCompletePage = new CheckoutCompletePage();
+
   it('check checkout e2e', async () => {
     await loginPage.open();
     await loginPage.isPageOpened();

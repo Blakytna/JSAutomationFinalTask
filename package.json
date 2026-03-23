@@ -2,6 +2,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@wdio/allure-reporter": "^9.26.1",
+    "@wdio/cli": "^9.27.0",
     "@wdio/local-runner": "^9.26.1",
     "@wdio/mocha-framework": "^9.26.1",
     "eslint": "^10.1.0",
@@ -13,6 +14,8 @@
   },
   "scripts": {
     "wdio": "wdio run ./src/config/wdio.conf.js",
+    "report:generate": "npx allure generate allure-results --clean",
+    "report:open": "npx allure open allure-report",
     "prepare": "husky"
   },
   "husky": {
